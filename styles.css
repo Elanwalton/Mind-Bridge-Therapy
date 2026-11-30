@@ -222,34 +222,40 @@ button {
 .brand-logo:hover { opacity: 0.88; }
 
 .logo-mark {
-  width: 54px;
-  height: 38px;
+  height: 44px;
+  width: auto;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #000;
-  border: 1px solid rgba(245, 158, 11, 0.25);
+  background: #f8fafc;
+  border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 8px;
-  box-shadow: 0 0 10px rgba(245, 158, 11, 0.08);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
   flex-shrink: 0;
   overflow: hidden;
-  padding: 2px;
+  padding: 4px 8px;
 }
 
 .brand-logo-img {
-  width: 100%;
   height: 100%;
+  width: auto;
   object-fit: contain;
   display: block;
 }
 
+.footer-logo-wrap {
+  display: inline-block;
+  background: #f8fafc;
+  padding: 10px 14px;
+  border-radius: 12px;
+  margin-bottom: 0.85rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
+
 .footer-logo-img {
-  width: 150px;
+  width: 160px;
   height: auto;
   display: block;
-  margin-bottom: 0.75rem;
-  border-radius: 8px;
-  mix-blend-mode: lighten;
 }
 
 .brand-svg { width: 24px; height: 24px; }
@@ -3110,8 +3116,9 @@ button {
     overflow: hidden !important;
   }
   .logo-mark {
-    width: 44px !important;
-    height: 32px !important;
+    height: 36px !important;
+    width: auto !important;
+    padding: 3px 6px !important;
     border-radius: 6px !important;
     flex-shrink: 0 !important;
   }
