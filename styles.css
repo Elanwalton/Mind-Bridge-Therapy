@@ -222,16 +222,34 @@ button {
 .brand-logo:hover { opacity: 0.88; }
 
 .logo-mark {
-  width: 36px;
-  height: 36px;
+  width: 54px;
+  height: 38px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, #1a1b25, #121319);
+  background: #000;
   border: 1px solid rgba(245, 158, 11, 0.25);
   border-radius: 8px;
   box-shadow: 0 0 10px rgba(245, 158, 11, 0.08);
   flex-shrink: 0;
+  overflow: hidden;
+  padding: 2px;
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.footer-logo-img {
+  width: 150px;
+  height: auto;
+  display: block;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  mix-blend-mode: lighten;
 }
 
 .brand-svg { width: 24px; height: 24px; }
@@ -1204,6 +1222,33 @@ button {
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.45);
 }
 
+.founder-full-story {
+  margin: 0.75rem 0 1rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.founder-full-story[hidden] {
+  display: none;
+}
+
+.founder-full-story p {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin: 0;
+}
+
+.founder-full-story p.story-thesis {
+  color: #fff;
+  font-weight: 600;
+  border-left: 3px solid var(--accent-amber);
+  padding-left: 0.85rem;
+}
+
 .founder-card-eyebrow {
   display: inline-flex;
   align-items: center;
@@ -2157,9 +2202,9 @@ button {
    -------------------------------------------------------------------------- */
 .donation-channels-grid {
   display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 2rem;
-  max-width: 1060px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  max-width: 1200px;
   margin: 0 auto;
 }
 
@@ -3065,8 +3110,8 @@ button {
     overflow: hidden !important;
   }
   .logo-mark {
-    width: 30px !important;
-    height: 30px !important;
+    width: 44px !important;
+    height: 32px !important;
     border-radius: 6px !important;
     flex-shrink: 0 !important;
   }

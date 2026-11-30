@@ -296,6 +296,24 @@ window.switchShareTab = function(tabName) {
 };
 
 /* --------------------------------------------------------------------------
+   Collapsible Community Story
+   -------------------------------------------------------------------------- */
+window.toggleCommunityStory = function(button) {
+  const story = document.getElementById('communityFullStory');
+  if (!story) return;
+  const isHidden = story.hasAttribute('hidden');
+  if (isHidden) {
+    story.removeAttribute('hidden');
+    button.setAttribute('aria-expanded', 'true');
+    button.innerHTML = '<span>Show Less</span><span class="story-chevron" aria-hidden="true">&uarr;</span>';
+  } else {
+    story.setAttribute('hidden', '');
+    button.setAttribute('aria-expanded', 'false');
+    button.innerHTML = '<span>Read Full Story</span><span class="story-chevron" aria-hidden="true">&darr;</span>';
+  }
+};
+
+/* --------------------------------------------------------------------------
    FAQ Accordions
    -------------------------------------------------------------------------- */
 window.toggleFaq = function(button) {
